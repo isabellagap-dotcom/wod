@@ -9,28 +9,28 @@ avioes = {
     "velocidade": 250,
     "dano": 1,
     "vidas": 1,
-    "image": "vai/avioes/fw.png", 
+    "image": "images/avioes/fw.png", 
     "cooldown_tiro": 1
   },
   "MBF": {
     "velocidade": 100,
     "dano": 1,
     "vidas": 2,
-    "image": "vai/avioes/mbf.png",
+    "image": "images/avioes/mbf.png",
     "cooldown_tiro": 0.8
   },
   "he_111": {
     "velocidade": 50,
     "dano": 0, # nao atira
     "vidas": 3,
-    "image": "vai/avioes/he_111.png",
+    "image": "images/avioes/he_111.png",
     "cooldown_tiro": 999999 # Um tempo absurdamente alto para simular que não atira
   },
   "big_boss": {
     "velocidade": 60,
     "dano": 1,
     "vidas": 15,
-    "image": "vai/avioes/Sprite_final.png",
+    "image": "images/avioes/Sprite_final.png",
     "cooldown_tiro": 0.5
   }
   # o "big_boss" de fora da lista comum para ele não spawnar aleatoriamente no meio do jogo comum
@@ -110,7 +110,7 @@ class InimigaNave:
     def shoot(self, dt):
         for nave in self.naves_passadas:
             if nave.time_intervalo >= nave.cooldown_tiro:
-                novo_tiro = Sprite("vai/artes/fogo.png")
+                novo_tiro = Sprite("images/frames_explosao/two.png")
                 novo_tiro.x = nave.x + (nave.width // 2) - (novo_tiro.width // 2)
                 novo_tiro.y = nave.y + nave.height
                 novo_tiro.dano = nave.dano 

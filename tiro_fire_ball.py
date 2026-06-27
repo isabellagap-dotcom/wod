@@ -4,7 +4,7 @@ from PPlay.gameimage import GameImage
 class TiroHighFire(GameImage):
     """Tiro especial que gira continuamente usando o sistema de rotação do GameImage."""
     def __init__(self, x, y):
-        super().__init__("vai/artes/high_fire.png")
+        super().__init__("images/frames_explosao/five.png")
         self.x = x
         self.y = y
         self.dano = 999

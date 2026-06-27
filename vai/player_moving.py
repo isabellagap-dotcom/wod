@@ -13,14 +13,20 @@ teclado = Window.get_keyboard()
 jx = janela.width
 jy = janela.height
 
-player = Sprite("vai/Player.png")
-fundo = Sprite("vai/artes/Fundo.png")
-retangulo = Sprite("caixas/ret.png")
-ret_menor = Sprite("caixas/ret_menor.png")
+player = Sprite("images/Player.png")
+fundo = Sprite("images/oldpaper.png")
+retangulo = Sprite("images/oldpaper.png")
+ret_menor = Sprite("images/oldpaper.png")
 
 nuvens_passadas = []
 # Lista com os caminhos das imagens
-nuvens_arquivos = ["vai/Clouds/cloud1.png", "vai/Clouds/cloud2.png", "vai/Clouds/cloud3.png", "vai/Clouds/cloud4.png", "vai/Clouds/cloud5.png"]
+    nuvens_arquivos = [
+        "images/Clouds/cloud1.png",
+        "images/Clouds/cloud2.png",
+        "images/Clouds/cloud3.png",
+        "images/Clouds/cloud4.png",
+        "images/Clouds/cloud5.png",
+    ]
 
 player.x = janela.width//2 - player.width//2
 player.y = janela.height - player.height - 10

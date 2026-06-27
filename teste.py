@@ -160,8 +160,8 @@ class Game:
 
 
         # Botão de pausa
-        self.img_pausa = Sprite("images/pausa.png")
-        self.img_continue = Sprite("images/continue.png")
+        self.img_pausa = Sprite("images/icones/pausa.png")
+        self.img_continue = Sprite("images/icones/continue.png")
         self.btn_pausa = self.img_pausa
         self.btn_pausa.x = 10
         self.btn_pausa.y = 10
@@ -169,8 +169,8 @@ class Game:
         self.pausa_clicado = False
 
         #file aberto e fechado
-        self.ico_info_fechado = Sprite("images/file_close.png")
-        self.ico_info_aberto  = Sprite("images/file_open.png")
+        self.ico_info_fechado = Sprite("images/icones/file_close.png")
+        self.ico_info_aberto  = Sprite("images/icones/file_open.png")
         self.ico_info         = self.ico_info_fechado  # começa fechado
         
         
@@ -209,12 +209,12 @@ class Game:
         self.big_boss_apareceu = False  # Flag para saber se já foi disparado o spawn
 
         # trilha sonora interna
-        self.soundtrack = Sound("vai/artes/Trilha.ogg")
+        self.soundtrack = Sound("sounds/Trilha.ogg")
         #self.soundtrack.set_repeat(True)
         self.vol = 60
         self.soundtrack.set_volume(self.vol)  # Ajuste o volume conforme necessário
         self.soundtrack.play(-1)
-        self.som_gameover = Sound("vai/artes/gameover.mp3")
+        self.som_gameover = Sound("sounds/gameover.mp3")
         self.som_gameover.set_volume(100)
         self.gameover_tocando = False
 

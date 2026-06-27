@@ -11,15 +11,15 @@ janela = Window(400, 700)
 
 teclado = Window.get_keyboard()
 
-player = Sprite("vai/Player.png")
-capa = Sprite("vai/Capa.png")
+player = Sprite("images/Player.png")
+capa = Sprite("images/oldpaper.png")
 
 player.x = janela.width//2 - player.width//2
 player.y = janela .height - player.height - 10
 
 fundo = ParallaxSystem()
-fundo.add_layer("vai/artes/Fundo.png", 0.0)
-fundo.add_layer("vai/artes/Nuvens.png", 0.4)
+fundo.add_layer("images/oldpaper.png", 0.0)
+fundo.add_layer("images/Clouds/cloud1.png", 0.4)
 
 player.set_position((janela.width//2 - player.width//2), (janela.height - player.height - 10))
 

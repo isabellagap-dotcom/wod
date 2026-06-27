@@ -8,7 +8,7 @@ class Player:
     """Classe que cria o jogador, seus tiros e seus controles."""
     def __init__(self, window):
         self.window = window
-        self.player = Sprite("vai/Player.png")
+        self.player = Sprite("images/Player.png")
         self.player.x = window.width // 2 - self.player.width // 2
         self.player.y = window.height - self.player.height - 10
         self.speed_x = 6
@@ -16,8 +16,8 @@ class Player:
         self.vida = 50
 
         # sobre o tiro
-        self.tiro = Sprite("vai/artes/tiro.png")
-        self.fire_sound = Sound("vai/artes/dragon_fire.mp3")
+        self.tiro = Sprite("images/frames_explosao/one.png")
+        self.fire_sound = Sound("sounds/dragon_fire.mp3")
         self.fire_sound.set_volume(30)
         self.lista_tiros = []
         self.lista_rastro = []
@@ -44,7 +44,7 @@ class Player:
 
     def shoot(self, keyboard, dt):
         if keyboard.key_pressed("SPACE") and self.time_intervalo >= self.cooldown_tiro:
-            novo_tiro = Sprite("vai/artes/tiro.png")
+            novo_tiro = Sprite("images/frames_explosao/one.png")
             novo_tiro.x = self.player.x + (self.player.width // 2) - (novo_tiro.width // 2)
             novo_tiro.y = self.player.y - novo_tiro.height
             novo_tiro.dano = 1
